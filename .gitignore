@@ -1,0 +1,5 @@
+node_modules/
+.env
+prod/server.js
+prod/server.js.map
+prod/server.js.LEGAL.txt

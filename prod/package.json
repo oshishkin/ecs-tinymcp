@@ -1,0 +1,13 @@
+{
+  "name": "ecs-mcp-server",
+  "version": "0.3.0",
+  "description": "MCP server for product search via the ECS API",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  }
+}
